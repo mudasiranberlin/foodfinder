@@ -95,3 +95,7 @@ export function LocationProvider({ children }) {
 export function useLocation() {
   return useContext(LocationContext);
 }
+
+export function useLocation() {
+  return useContext(LocationContext);
+}
